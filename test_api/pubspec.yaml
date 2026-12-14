@@ -1,0 +1,8 @@
+name: test_api
+
+environment: 
+  sdk: ^3.6.1
+
+dependencies: 
+  http: ^1.6.0
+  dio: ^5.9.2
